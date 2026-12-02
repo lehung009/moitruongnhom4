@@ -1,0 +1,205 @@
+/* 1. Thiết lập chung cho toàn trang */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f1f8e9; /* Màu xanh lá rất nhạt dịu mắt */
+    color: #212121;
+}
+
+/* Khung chứa giúp nội dung căn giữa màn hình, không bị tràn */
+.khung-chua {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* 2. Phần đầu trang và thanh điều hướng */
+#dau-trang {
+    background-color: #2e7d32; /* Xanh lá đậm chủ đạo */
+    color: #ffffff;
+    text-align: center;
+    padding-top: 25px;
+}
+
+#dau-trang h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.khau-hieu {
+    font-style: italic;
+    margin-bottom: 20px;
+    color: #c8e6c9;
+}
+
+.thanh-menu {
+    background-color: #1b5e20;
+    padding: 10px 0;
+}
+
+.thanh-menu ul {
+    list-style-type: none; /* Bỏ dấu chấm đầu dòng của danh sách */
+}
+
+.thanh-menu li {
+    display: inline-block; /* Xếp các mục menu nằm ngang */
+    margin: 0 15px;
+}
+
+.thanh-menu a {
+    color: #ffffff;
+    text-decoration: none; /* Bỏ gạch chân mặc định của thẻ a */
+    font-weight: bold;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+/* Hiệu ứng khi di chuột vào menu (Pseudo-class :hover) */
+.thanh-menu a:hover {
+    background-color: #4caf50;
+}
+
+/* 3. Các khối nội dung chính (Mô hình hộp - Box Model) */
+.khoi-noi-dung {
+    background-color: #ffffff;
+    margin: 25px 0;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 6px solid #2e7d32;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.khoi-noi-dung h2 {
+    color: #1b5e20;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e8f5e9;
+    padding-bottom: 6px;
+}
+
+/* Bố cục 3 cột bằng Flexbox cho mục Tiết kiệm năng lượng */
+.hang-the {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.the-thong-tin {
+    flex: 1; /* Chia đều độ rộng 3 thẻ */
+    background-color: #e8f5e9;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #c8e6c9;
+}
+
+.the-thong-tin h3 {
+    color: #2e7d32;
+    margin-bottom: 8px;
+    font-size: 17px;
+}
+
+/* 4. Định dạng Bảng phân loại rác */
+.bang-rac {
+    width: 100%;
+    border-collapse: collapse; /* Gộp viền ô bảng thành 1 nét đơn */
+    margin-top: 15px;
+}
+
+.bang-rac th, .bang-rac td {
+    border: 1px solid #bdbdbd;
+    padding: 12px;
+    text-align: left;
+}
+
+.bang-rac th {
+    background-color: #2e7d32;
+    color: #ffffff;
+}
+
+.bang-rac tr:nth-child(even) {
+    background-color: #f9fbe7; /* Tô màu xen kẽ các dòng chẵn */
+}
+
+.nhan-mau {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 4px;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.mau-xanh-la { background-color: #388e3c; }
+.mau-vang { background-color: #fbc02d; color: #212121; }
+.mau-xam { background-color: #616161; }
+
+/* 5. Danh sách hành động xanh */
+.danh-sach-xanh {
+    margin-top: 12px;
+    padding-left: 25px;
+}
+
+.danh-sach-xanh li {
+    margin-bottom: 10px;
+}
+
+/* 6. Định dạng Biểu mẫu (Form) */
+.bieu-mau {
+    margin-top: 15px;
+}
+
+.nhom-nhap {
+    margin-bottom: 15px;
+}
+
+.nhom-nhap label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #1b5e20;
+}
+
+.nhom-nhap input,
+.nhom-nhap select,
+.nhom-nhap textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a5d6a7;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.nut-gui {
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.nut-gui:hover {
+    background-color: #1b5e20;
+}
+
+/* 7. Chân trang */
+.chan-trang {
+    background-color: #1b5e20;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.chan-trang a {
+    color: #c8e6c9;
+    text-decoration: none;
+    font-weight: bold;
+}
